@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+}
+
+#video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transform: scaleX(-1);
+    filter: brightness(0.78) contrast(1.08) saturate(1.1);
+}
+
+#overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+
+    transform: scaleX(-1);
+}
+
+.top-bar {
+    position: absolute;
+    top: 28px;
+    left: 34px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 24px;
+    border-radius: 999px;
+
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+
+    background: rgba(10, 10, 10, 0.48);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glow-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #88ffff;
+    box-shadow: 0 0 20px #88ffff;
+}
+
+.status-card {
+    position: absolute;
+    top: 28px;
+    right: 34px;
+
+    padding: 22px 28px;
+    border-radius: 28px;
+
+    color: white;
+    background: rgba(10, 10, 10, 0.48);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.status-card p,
+.caption-card p {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.status-card h2 {
+    font-size: 24px;
+}
+
+.caption-card {
+    position: absolute;
+    left: 50%;
+    bottom: 55px;
+    transform: translateX(-50%);
+
+    min-width: 620px;
+    padding: 24px 38px;
+    text-align: center;
+
+    color: white;
+    border-radius: 30px;
+
+    background: rgba(10, 10, 10, 0.55);
+    backdrop-filter: blur(22px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.5);
+}
+
+.caption-card p {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.caption-card h1 {
+    font-size: 46px;
+    font-weight: 800;
+}

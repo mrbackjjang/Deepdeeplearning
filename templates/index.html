@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>  
+    <meta charset="UTF-8">
+    <title>Sign Language Program</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app">
+    <video id="video" autoplay playsinline muted></video>
+    <canvas id="overlay"></canvas>
+
+    <div class="top-bar">
+        <div class="glow-dot"></div>
+        <span>Sign Language Porgram</span>
+    </div>
+
+    <div class="status-card">
+        <p>Status</p>
+        <h2 id="status-text">Starting Camera...</h2>
+    </div>
+
+    <div class="caption-card">
+        <p>Recognized Text</p>
+        <h1 id="prediction">Loading...</h1>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
